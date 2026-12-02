@@ -1,0 +1,17 @@
+{
+  "name": "aquabalance-api",
+  "version": "1.0.0",
+  "description": "REST API for the AquaBalance aquarium planner (species catalog + tank simulation)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
